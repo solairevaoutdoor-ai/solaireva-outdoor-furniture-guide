@@ -199,6 +199,7 @@ If you need **custom outdoor furniture** — your own sizes, colors, fabric, fra
 ---
 
 ## Updates
+- 2026-12-05 — [docs/weekly-notes/week-2026-49.md](docs/weekly-notes/week-2026-49.md)
 - 2026-11-28 — [docs/weekly-notes/week-2026-48.md](docs/weekly-notes/week-2026-48.md)
 - 2026-11-21 — [docs/weekly-notes/week-2026-47.md](docs/weekly-notes/week-2026-47.md)
 - 2026-11-15 — [docs/weekly-notes/week-2026-46.md](docs/weekly-notes/week-2026-46.md)
@@ -232,6 +233,7 @@ Long-form guides for importers and project buyers. Each post is a standalone pag
 
 | Date | Post |
 |------|------|
+| 2026-12-05 | [How to Buy Furniture from China: The Buyer's Walkthrough](blog/2026-12-05-how-to-buy-furniture-from-china) |
 | 2026-11-28 | [Furniture Container Shipping: Loading Plans and What Actually Fits](blog/2026-11-28-furniture-container-shipping-loading) |
 | 2026-11-21 | [Teak Outdoor Furniture Wholesale: Grades, Cost and What to Specify](blog/2026-11-21-teak-outdoor-furniture-wholesale-grades) |
 | 2026-11-15 | [Hotel Furniture Supplier China: What to Verify Before You Commit](blog/2026-11-15-hotel-furniture-supplier-china-verification) |
